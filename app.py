@@ -639,6 +639,8 @@ else:
              if place:
 
                 import urllib.parse
+import utils.transport
+import utils.session
                 q = urllib.parse.quote(place)
                  # Google Maps embed URL (no API key required)
                 map_url = f"https://www.google.com/maps?q={q}&output=embed"
